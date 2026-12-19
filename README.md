@@ -1,47 +1,20 @@
+<div align="center">
 
+# Hi, I'm Yashasvi
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/iacy1iCRyhgBNi6Mq1/giphy.gif" width="150"/>
+**Builder · AI Infrastructure & Distributed Systems**
+
+[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/yashasvikundu)
+
 </div>
-
-<div id="badges">
-  <p align="center">
-  <a href="https://www.linkedin.com/in/yashasvikundu">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  </p>
-</div>
-
-
-<h1>
-  <p align="center">
-  hey there
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-  </p>
-</h1>
-
-### :man_technologist: &nbsp;About Me :
-
-I am a Backend Developer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">.
-
-- 🔭 Always curious for learning new technologies.
-- 🌱 Exploring new Algorithms and Design patterns.
-- ⚡ In my free time I solve competitive programming problems.
-- 📫 How to reach me: &nbsp; [![Linkedin Badge](https://img.shields.io/badge/-yashasvi-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/yashasvikundu/)
 
 ---
 
-### :hammer_and_wrench: Languages and Tools :
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg" title="Redis" alt="Redis" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="cplusplus" alt="cplusplus" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/go/go-original.svg" title="Go" alt="Go" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg" title="Bash" alt="Bash" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/kubernetes/kubernetes-plain.svg" title="kubernetes" alt="kubernetes" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" title="mongodb"  alt="mongodb" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" title="mysql"  alt="mysql" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-</div>
+I’m a builder with 4+ years of experience taking complex, large-scale infrastructure from ambiguity to production. Currently at **Google**, I work on deploying and scaling **Gemini inference across private clouds**—building the foundational systems that bring frontier AI to enterprise environments.
+
+### Previously
+- **Nutanix** — Architected high-performance Kubernetes storage for stateful workloads, delivering ~90% higher IOPS and ~50% lower latency with LVM-backed persistent volumes, building topology-aware provisioning across multi-failure-domain clusters, and boosting control-plane throughput by ~70%.
+- **Anakin (YC S21)** — Built from the ground up in a fast-moving startup environment, scaling distributed systems to 100K+ concurrent requests, shipping <50ms APIs for 10K+ users, and running ~10TB/month logging infrastructure with near-zero downtime.
+
+### What Excites Me
+I’m deeply passionate about the intersection of AI hardware and models—bridging raw compute and frontier intelligence to power fast, efficient, and resilient inference at scale.
